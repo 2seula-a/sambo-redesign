@@ -1,0 +1,103 @@
+.company-about { background: #FAF8F4; }
+.company-history { background: #EAE1D4; }
+.company-strengths { background: #fff; }
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10vw;
+}
+.lead {
+  font-size: clamp(16px, 1.35vw, 18px);
+  line-height: 1.8;
+}
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--kraft);
+}
+.time {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 12px 0 0;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.time strong {
+  font: 700 clamp(28px, 4vw, 52px)/1.2 Manrope, sans-serif;
+  color: var(--primary);
+}
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--line);
+}
+.feature {
+  background: #fff;
+  padding: clamp(20px, 3vw, 36px);
+}
+.feature > svg, .production-flow svg {
+  width: 32px;
+  height: 32px;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+.feature span {
+  font: 600 12px Manrope;
+  letter-spacing: 0.12em;
+  color: var(--primary);
+}
+.feature h3 {
+  font-size: clamp(20px, 1.8vw, 26px);
+  margin: 12px 0 8px;
+}
+.feature p {
+  color: var(--muted);
+  margin: 0;
+}
+.sustainability {
+  background: var(--dark);
+  color: #fff;
+}
+.sustainability .lead {
+  color: #c0c8cf;
+}
+.production-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 3vw, 32px);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.production-flow li {
+  border-top: 1px solid var(--kraft);
+  padding-top: 20px;
+}
+.production-flow h3 { margin: 0; }
+.company-image-rotation img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.company-image-overlay {
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+.company-image-overlay.is-visible { opacity: 1; }
+.company-image-rotation button {
+  position: relative;
+  color: #fff;
+  background: var(--dark);
+  border: 1px solid #fff;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+@media (max-width: 767px) {
+  .timeline, .production-flow { grid-template-columns: minmax(0, 1fr); }
+  .time { padding: 16px 0; border-bottom: 1px solid var(--kraft); }
+  .production-flow { gap: 16px; }
+}

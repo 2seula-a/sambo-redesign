@@ -1,0 +1,19 @@
+.detail-body {
+  padding: 60px 0 120px;
+}
+.board-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8vw;
+  align-items: center;
+  padding: 70px 0;
+  border-bottom: 1px solid var(--line);
+}
+.board-row > div:last-child > p:not(.eyebrow) {
+  color: var(--muted);
+}
+.board-image {
+  width: 100%;
+  height: 330px;
+  object-fit: contain;
+}

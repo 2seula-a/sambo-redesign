@@ -1,0 +1,25 @@
+.factory-list {
+  display: grid;
+  gap: 110px;
+}
+.factory-detail {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 7vw;
+  align-items: center;
+}
+.factory-detail:nth-child(even) .factory-detail-image {
+  order: 2;
+}
+.factory-detail-image {
+  width: 100%;
+  object-fit: contain;
+  height: 480px;
+}
+.factory-detail dt {
+  display: flex;
+  gap: 6px;
+}
+.factory-detail dt svg {
+  width: 16px;
+}
